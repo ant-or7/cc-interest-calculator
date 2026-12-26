@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62c5ff"/>
+      <stop offset="1" stop-color="#2357df"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#e8f2ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.18" r="0.9">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect x="28" y="28" width="968" height="968" rx="250" fill="url(#tile)"/>
+  <rect x="28" y="28" width="968" height="968" rx="250" fill="url(#glow)"/>
+  <ellipse cx="480" cy="800" rx="310" ry="54" fill="#082f99" opacity=".22" filter="url(#shadow)"/>
+  <circle cx="470" cy="475" r="300" fill="#0c368f" opacity=".2" transform="translate(0 18)"/>
+  <circle cx="470" cy="465" r="300" fill="url(#coin)"/>
+  <circle cx="470" cy="465" r="286" fill="none" stroke="#fff" stroke-opacity=".76" stroke-width="5"/>
+  <g fill="#2e63d9">
+    <circle cx="382" cy="365" r="54"/>
+    <circle cx="585" cy="568" r="54"/>
+  </g>
+  <path d="M350 620 620 310" fill="none" stroke="#2e63d9" stroke-width="56" stroke-linecap="round"/>
+  <path d="M585 770 690 690 770 718 866 575" fill="none" stroke="#35d3a6" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m814 574 55-4-4 55" fill="none" stroke="#35d3a6" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
