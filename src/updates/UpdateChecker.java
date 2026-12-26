@@ -15,7 +15,7 @@ import javax.swing.SwingUtilities;
 public final class UpdateChecker {
     public static final String CURRENT_VERSION = "1.0.0";
     // Set this to the GitHub owner and repository, for example "owner/repository".
-    private static final String GITHUB_REPOSITORY = "";
+    private static final String GITHUB_REPOSITORY = "ant-or7/cc-interest-calculator";
     private static final Pattern TAG = Pattern.compile("\"tag_name\"\\s*:\\s*\"([^\"]+)\"");
 
     private UpdateChecker() {}
